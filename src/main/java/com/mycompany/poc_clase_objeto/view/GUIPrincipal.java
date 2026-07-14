@@ -11,7 +11,7 @@ import javax.swing.JOptionPane;
  * @author lauren.ortiz
  */
 public class GUIPrincipal extends javax.swing.JFrame {
-    
+
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(GUIPrincipal.class.getName());
 
     /**
@@ -31,12 +31,47 @@ public class GUIPrincipal extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jMenuItem2 = new javax.swing.JMenuItem();
+        jRadioButtonMenuItem1 = new javax.swing.JRadioButtonMenuItem();
+        jMenuBar2 = new javax.swing.JMenuBar();
+        jMenu4 = new javax.swing.JMenu();
+        jMenu5 = new javax.swing.JMenu();
+        jPopupMenu1 = new javax.swing.JPopupMenu();
+        jMenuBar3 = new javax.swing.JMenuBar();
+        jMenu6 = new javax.swing.JMenu();
+        jMenu7 = new javax.swing.JMenu();
+        jMenuItem3 = new javax.swing.JMenuItem();
         jMenuBar1 = new javax.swing.JMenuBar();
         jMenu1 = new javax.swing.JMenu();
         jMenu3 = new javax.swing.JMenu();
-        jMenuItem2 = new javax.swing.JMenuItem();
+        ListarProducto = new javax.swing.JMenuItem();
+        BuscarProducto = new javax.swing.JMenuItem();
+        ActualizarProducto = new javax.swing.JMenuItem();
+        AdiccionarProducto = new javax.swing.JMenuItem();
+        EliminarProducto = new javax.swing.JCheckBoxMenuItem();
+        jMenu8 = new javax.swing.JMenu();
+        jMenuItem4 = new javax.swing.JMenuItem();
         jMenu2 = new javax.swing.JMenu();
         jMenuItem1 = new javax.swing.JMenuItem();
+
+        jMenuItem2.setText("jMenuItem2");
+
+        jRadioButtonMenuItem1.setSelected(true);
+        jRadioButtonMenuItem1.setText("jRadioButtonMenuItem1");
+
+        jMenu4.setText("File");
+        jMenuBar2.add(jMenu4);
+
+        jMenu5.setText("Edit");
+        jMenuBar2.add(jMenu5);
+
+        jMenu6.setText("File");
+        jMenuBar3.add(jMenu6);
+
+        jMenu7.setText("Edit");
+        jMenuBar3.add(jMenu7);
+
+        jMenuItem3.setText("jMenuItem3");
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
         setTitle("GlamStore");
@@ -46,11 +81,37 @@ public class GUIPrincipal extends javax.swing.JFrame {
 
         jMenu3.setText("Producto");
 
-        jMenuItem2.setText("Adicionar");
-        jMenuItem2.addActionListener(this::jMenuItem2ActionPerformed);
-        jMenu3.add(jMenuItem2);
+        ListarProducto.setText("Listar");
+        ListarProducto.setActionCommand("");
+        ListarProducto.addActionListener(this::ListarProductoActionPerformed);
+        jMenu3.add(ListarProducto);
+
+        BuscarProducto.setText("Buscar");
+        BuscarProducto.addActionListener(this::BuscarProductoActionPerformed);
+        jMenu3.add(BuscarProducto);
+
+        ActualizarProducto.setText("Actualizar");
+        ActualizarProducto.addActionListener(this::ActualizarProductoActionPerformed);
+        jMenu3.add(ActualizarProducto);
+
+        AdiccionarProducto.setText("Adicionar");
+        AdiccionarProducto.addActionListener(this::AdiccionarProductoActionPerformed);
+        jMenu3.add(AdiccionarProducto);
+
+        EliminarProducto.setSelected(true);
+        EliminarProducto.setText("Eliminar");
+        EliminarProducto.addActionListener(this::EliminarProductoActionPerformed);
+        jMenu3.add(EliminarProducto);
 
         jMenuBar1.add(jMenu3);
+
+        jMenu8.setText("Canasta");
+
+        jMenuItem4.setText("Adicionar");
+        jMenuItem4.addActionListener(this::jMenuItem4ActionPerformed);
+        jMenu8.add(jMenuItem4);
+
+        jMenuBar1.add(jMenu8);
 
         jMenu2.setText("Ayuda");
 
@@ -77,15 +138,50 @@ public class GUIPrincipal extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void jMenuItem1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem1ActionPerformed
-       JOptionPane.showMessageDialog(this, "Desarrollado por Lauren");
+        JOptionPane.showMessageDialog(this, "Desarrollado por Lauren");
     }//GEN-LAST:event_jMenuItem1ActionPerformed
 
-    private void jMenuItem2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem2ActionPerformed
+    private void AdiccionarProductoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_AdiccionarProductoActionPerformed
         GUIAdicionarProducto gui;
         gui = new GUIAdicionarProducto();
-        
+
         gui.setVisible(true);
-    }//GEN-LAST:event_jMenuItem2ActionPerformed
+    }//GEN-LAST:event_AdiccionarProductoActionPerformed
+
+    private void ListarProductoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ListarProductoActionPerformed
+        GUIListarProducto gui;
+        gui = new GUIListarProducto();
+
+        gui.setVisible(true);
+    }//GEN-LAST:event_ListarProductoActionPerformed
+
+    private void ActualizarProductoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ActualizarProductoActionPerformed
+        GUIActualizarProducto gui;
+        gui = new GUIActualizarProducto();
+
+        gui.setVisible(true);
+    }//GEN-LAST:event_ActualizarProductoActionPerformed
+
+    private void BuscarProductoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_BuscarProductoActionPerformed
+        GUIBuscarProducto gui;
+        gui = new GUIBuscarProducto();
+
+        gui.setVisible(true);
+    }//GEN-LAST:event_BuscarProductoActionPerformed
+
+    private void EliminarProductoActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_EliminarProductoActionPerformed
+        GUIEliminarProducto gui;
+        gui = new GUIEliminarProducto();
+
+        gui.setVisible(true);
+    }//GEN-LAST:event_EliminarProductoActionPerformed
+
+    private void jMenuItem4ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_jMenuItem4ActionPerformed
+       GUIAdicionarCanasta gui;
+        gui = new GUIAdicionarCanasta();
+
+        gui.setVisible(true);
+    }//GEN-LAST:event_jMenuItem4ActionPerformed
 
     /**
      * @param args the command line arguments
@@ -113,11 +209,27 @@ public class GUIPrincipal extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JMenuItem ActualizarProducto;
+    private javax.swing.JMenuItem AdiccionarProducto;
+    private javax.swing.JMenuItem BuscarProducto;
+    private javax.swing.JCheckBoxMenuItem EliminarProducto;
+    private javax.swing.JMenuItem ListarProducto;
     private javax.swing.JMenu jMenu1;
     private javax.swing.JMenu jMenu2;
     private javax.swing.JMenu jMenu3;
+    private javax.swing.JMenu jMenu4;
+    private javax.swing.JMenu jMenu5;
+    private javax.swing.JMenu jMenu6;
+    private javax.swing.JMenu jMenu7;
+    private javax.swing.JMenu jMenu8;
     private javax.swing.JMenuBar jMenuBar1;
+    private javax.swing.JMenuBar jMenuBar2;
+    private javax.swing.JMenuBar jMenuBar3;
     private javax.swing.JMenuItem jMenuItem1;
     private javax.swing.JMenuItem jMenuItem2;
+    private javax.swing.JMenuItem jMenuItem3;
+    private javax.swing.JMenuItem jMenuItem4;
+    private javax.swing.JPopupMenu jPopupMenu1;
+    private javax.swing.JRadioButtonMenuItem jRadioButtonMenuItem1;
     // End of variables declaration//GEN-END:variables
 }

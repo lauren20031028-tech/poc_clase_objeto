@@ -1,6 +1,7 @@
-com\mycompany\poc_clase_objeto\service\ServicioProductos.class
 com\mycompany\poc_clase_objeto\model\Producto.class
-com\mycompany\poc_clase_objeto\view\GUIAdicionarProducto.class
-com\mycompany\poc_clase_objeto\view\GUIPrincipal.class
+com\mycompany\poc_clase_objeto\view\GUIListarProducto.class
+com\mycompany\poc_clase_objeto\view\GUIListarProducto$1.class
 com\mycompany\poc_clase_objeto\POC_Clase_Objeto.class
+com\mycompany\poc_clase_objeto\service\ServicioProductos.class
+com\mycompany\poc_clase_objeto\view\GUIAdicionarProducto.class
 com\mycompany\poc_clase_objeto\service\ServicioCanastaCompras.class

@@ -8,7 +8,11 @@ public class ServicioProductos {
 
     private static ServicioProductos instance;
 
-    private static List<Producto> productos = new ArrayList();
+    private static List<Producto> productos = new ArrayList<>();
+
+    public static void eliminarProducto(int id) {
+        throw new UnsupportedOperationException("Not supported yet."); // Generated from nbfs://nbhost/SystemFileSystem/Templates/Classes/Code/GeneratedMethodBody
+    }
 
     private ServicioProductos() {
     }
@@ -21,19 +25,53 @@ public class ServicioProductos {
         return instance;
     }
 
-    public static List<Producto> getProductos() {
-        return productos;
+    public Producto getProducto(int id) {
+        return productos.stream()
+                .filter(obj -> obj.getId() == id)
+                .findFirst()
+                .orElse(null);
     }
 
-    public static void addProducto(Producto producto) {
+    public List<Producto> getProductos() {
+        return List.copyOf(productos);
+    }
+
+    public boolean existeProducto(int id) {
+        return productos.stream().anyMatch(p -> p.getId() == id);
+    }
+
+    public boolean actualizarProducto(Producto producto) {
+        for (int i = 0; i < productos.size(); i++) {
+            if (productos.get(i).getId() == producto.getId()) {
+                productos.set(i, producto);
+                return true;
+            }
+        }
+        return false;
+    }
+    
+    /* LAMBDAS
+    public boolean actualizarProducto(Producto producto) {
+    return productos.stream()
+            .filter(p -> p.getId() == producto.getId())
+            .findFirst()
+            .map(p -> {
+                int index = productos.indexOf(p);
+                productos.set(index, producto);
+                return true;
+            })
+            .orElse(false);
+}*/
+
+    public void addProducto(Producto producto) {
         productos.add(producto);
     }
 
-    public static boolean removeProducto(int id) {
+    public boolean removeProducto(int id) {
         return productos.removeIf(p -> p.getId() == id);
     }
 
-    public static int contarProductos() {
+    public int contarProductos() {
         return productos.size();
     }
 
